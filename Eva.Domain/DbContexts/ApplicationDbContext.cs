@@ -1,0 +1,20 @@
+﻿using Eva.Domain._Entities;
+using Microsoft.EntityFrameworkCore;
+using System.Reflection;
+
+namespace Eva.Domain.DbContexts
+{
+    public class ApplicationDbContext : DbContext
+    {
+        public ApplicationDbContext(DbContextOptions<ApplicationDbContext> options ) :base(options){}
+
+        public DbSet<Categories> Category { get; set; }
+        public DbSet<Product> Products{ get; set; }
+
+        protected override void OnModelCreating(ModelBuilder modelBuilder)
+        {
+            modelBuilder.ApplyConfigurationsFromAssembly(Assembly.GetExecutingAssembly());
+            
+        }
+    }
+}

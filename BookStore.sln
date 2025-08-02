@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35013.160
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Eva.Domain", "Eva.Domain\Eva.Domain.csproj", "{8F2D9E0B-646F-469F-947A-4D58E99C288E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Eva.Services", "Eva.Services\Eva.Services.csproj", "{489957D5-4A23-472E-9672-391F074AB6BE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Eva.WebApi", "Eva.WebApi\Eva.WebApi.csproj", "{56ABB755-4BED-4F07-BBD4-5185D473E82A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8F2D9E0B-646F-469F-947A-4D58E99C288E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8F2D9E0B-646F-469F-947A-4D58E99C288E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8F2D9E0B-646F-469F-947A-4D58E99C288E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8F2D9E0B-646F-469F-947A-4D58E99C288E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{489957D5-4A23-472E-9672-391F074AB6BE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{489957D5-4A23-472E-9672-391F074AB6BE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{489957D5-4A23-472E-9672-391F074AB6BE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{489957D5-4A23-472E-9672-391F074AB6BE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{56ABB755-4BED-4F07-BBD4-5185D473E82A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{56ABB755-4BED-4F07-BBD4-5185D473E82A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{56ABB755-4BED-4F07-BBD4-5185D473E82A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{56ABB755-4BED-4F07-BBD4-5185D473E82A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {236D4311-CD5A-494D-AC54-12563A076479}
+	EndGlobalSection
+EndGlobal
